@@ -1,0 +1,182 @@
+{
+  "file": "phase2/logs/b1-math-mixed.log",
+  "sha256": "0325abcd80d148a6994014fc4bf5eac04a88720f53434d7d8ad7f4a730a2f299",
+  "revision": {
+    "case": "arith_mul_sub_canary",
+    "source": "62b5f29a85416106b70cf16b9f1adb7cfbb8084b",
+    "digests": {
+      "1": "f533c28b2f3a51e3d291e43a811f2a143b361ceb30727a1152f4af532693790b",
+      "2": "f533c28b2f3a51e3d291e43a811f2a143b361ceb30727a1152f4af532693790b"
+    },
+    "model": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+    "cache": "installed base, fresh process and scratch"
+  },
+  "started": "2026-12-15T14:20:55.019581+00:00",
+  "prompt_ids": [
+    0,
+    128803,
+    109268,
+    343,
+    2491,
+    982,
+    223,
+    511,
+    11,
+    565,
+    223,
+    7833,
+    16,
+    19414,
+    418,
+    1353,
+    270,
+    9132,
+    16,
+    128804,
+    128822
+  ],
+  "input_tokens": 21,
+  "visible_tokens": 1,
+  "accepted_tokens": 1,
+  "rejected_tokens": 0,
+  "proposed_tokens": 0,
+  "eos": true,
+  "output_ids": [
+    28782,
+    1
+  ],
+  "logit_vectors": 2,
+  "routes": 880,
+  "parity_reference": null,
+  "load_s": 3.45719,
+  "ttft_after_load_s": 66.3351,
+  "prompt_including_head_tps": 0.3165744831921562,
+  "eos_s": 3.44966,
+  "engine_end_to_end_tps": 0.013653377606685788,
+  "gaps": 0,
+  "gap_s": 0,
+  "nodes": [
+    {
+      "guard": {
+        "exit": "0",
+        "sampled_peak_KiB": "3519024",
+        "swap_start_MiB": "473.31",
+        "end_MiB": "473.31",
+        "node": "1",
+        "peak_sampled_MiB": "473.31",
+        "thermal_peak": "0"
+      },
+      "accounting": {
+        "node": "1",
+        "elapsed_s": "73.438053",
+        "user_s": "42.822300",
+        "sys_s": "5.123555",
+        "inblock": "0",
+        "oublock": "0",
+        "free_bytes": "75150147584"
+      },
+      "metal": {
+        "reuse": "1",
+        "dispatches": "13990",
+        "mxfp4": "1676",
+        "fp8": "9441",
+        "bf16": "1098",
+        "buf_req": "43846",
+        "hits": "43831",
+        "pool_allocs": "15",
+        "transient_allocs": "0",
+        "pool_peak_mib": "55.06",
+        "ceiling_mib": "64.00",
+        "gpu_s": "2.076174",
+        "wall_s": "6.136185",
+        "cmd_buffers": "11297",
+        "host_waits": "11297",
+        "fused_experts": "918",
+        "fused_w13": "918",
+        "swiglu_qdq": "918"
+      },
+      "rdma": {
+        "activation_bytes": "295743800",
+        "matrix_setup_bytes": "3358720000",
+        "frames_each_direction": "10639",
+        "frame_bytes": "40960"
+      },
+      "group": {
+        "grouped": "0",
+        "rows": "0",
+        "group_wait_s": "0",
+        "transfer_s": "31.886",
+        "ctrl_wait_s": "0"
+      },
+      "bank": {
+        "installed_bytes": "0",
+        "requests": "1329",
+        "rows": "3150",
+        "logical_bytes": "24986050560",
+        "bank_read_s": "0",
+        "bank_compute_s": "0"
+      }
+    },
+    {
+      "guard": {
+        "exit": "0",
+        "sampled_peak_KiB": "3408208",
+        "swap_start_MiB": "425.12",
+        "end_MiB": "425.12",
+        "node": "2",
+        "peak_sampled_MiB": "425.12",
+        "thermal_peak": "0"
+      },
+      "accounting": {
+        "node": "2",
+        "elapsed_s": "74.515204",
+        "user_s": "18.149079",
+        "sys_s": "6.505852",
+        "inblock": "0",
+        "oublock": "0",
+        "free_bytes": "35423883264"
+      },
+      "metal": {
+        "reuse": "1",
+        "dispatches": "6996",
+        "mxfp4": "2618",
+        "fp8": "1760",
+        "bf16": "0",
+        "buf_req": "12276",
+        "hits": "12264",
+        "pool_allocs": "12",
+        "transient_allocs": "0",
+        "pool_peak_mib": "42.88",
+        "ceiling_mib": "64.00",
+        "gpu_s": "3.417278",
+        "wall_s": "12.685063",
+        "cmd_buffers": "3069",
+        "host_waits": "3069",
+        "fused_experts": "1309",
+        "fused_w13": "1309",
+        "swiglu_qdq": "1309"
+      },
+      "rdma": {
+        "activation_bytes": "295743800",
+        "matrix_setup_bytes": "3358720000",
+        "frames_each_direction": "10639",
+        "frame_bytes": "40960"
+      },
+      "group": {
+        "grouped": "0",
+        "rows": "0",
+        "group_wait_s": "0",
+        "transfer_s": "0.164818",
+        "ctrl_wait_s": "34.2932"
+      },
+      "bank": {
+        "installed_bytes": "0",
+        "requests": "1329",
+        "rows": "3150",
+        "logical_bytes": "24986050560",
+        "bank_read_s": "17.5411",
+        "bank_compute_s": "3.04414"
+      }
+    }
+  ]
+}

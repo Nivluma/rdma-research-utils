@@ -1,0 +1,2 @@
+# No third-party Python dependencies.
+# Requires Python >= 3.10; C++17/C++20 toolchain for probes.

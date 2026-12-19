@@ -1,0 +1,21 @@
+{
+  "case": "arith_mul_sub_canary",
+  "category": "arithmetic",
+  "prompt_sha256": "e61b109bb36d88d5345d18eb5adf44017bfd772f7ee05f01a6bccce3ff588c4b",
+  "expected": "765",
+  "visible_ids": [
+    28782
+  ],
+  "eos": true,
+  "grade": {
+    "passed": true,
+    "reason": "ok",
+    "details": {
+      "eos": true,
+      "visible_len": 1,
+      "value": 765,
+      "decoded_text": "765"
+    }
+  },
+  "log_sha256": "6f089f0f52db6e8823ebcf2b6d1d98ff11836decc294736b2296407143475790"
+}

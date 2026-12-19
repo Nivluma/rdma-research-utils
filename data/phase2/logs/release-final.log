@@ -1,0 +1,11 @@
+{"start":"2026-12-15T23:30:49.125032+00:00","guard_end":1797377474,"jobs":{"1":["python3","-B","-c","import os,subprocess,sys,time,shutil\nfrom pathlib import Path\nnames={'pair-run-metal','pair-run','evaluate-palette','run-reference','run-text','test-metal'}\nprocs=subprocess.check_output(['ps','-axo','pid=,comm='],text=True,timeout=3)\nmatches=[s for s in procs.splitlines() if len(s.split(None,1))==2 and (Path(s.strip().split(None,1)[1]).name in names or 'p2-' in Path(s.strip().split(None,1)[1]).name[:3])]\nprint('node',os.environ['WG_GUARD_NODE'],'matching_research_executables',len(matches),'free',shutil.disk_usage('.').free)\nassert not matches"],"2":["python3","-B","-c","import os,subprocess,sys,time,shutil\nfrom pathlib import Path\nnames={'pair-run-metal','pair-run','evaluate-palette','run-reference','run-text','test-metal'}\nprocs=subprocess.check_output(['ps','-axo','pid=,comm='],text=True,timeout=3)\nmatches=[s for s in procs.splitlines() if len(s.split(None,1))==2 and (Path(s.strip().split(None,1)[1]).name in names or 'p2-' in Path(s.strip().split(None,1)[1]).name[:3])]\nprint('node',os.environ['WG_GUARD_NODE'],'matching_research_executables',len(matches),'free',shutil.disk_usage('.').free)\nassert not matches"]},"meta":{},"guard":"510409dc387ef4bee7cd19e5389b8bd8e0334f54b79fc914531c3e529fe0df75"}
+=== node 1 ===
+node 1 matching_research_executables 0 free 74057662464
+accounting node=1 elapsed_s=0.035467 user_s=0.021201 sys_s=0.022763 inblock=0 oublock=0 free_bytes=74057662464
+guard exit=0 sampled_peak_KiB=256 swap_start_MiB=465.31 end_MiB=465.31 node=1 peak_sampled_MiB=465.31 thermal_peak=0
+
+=== node 2 ===
+node 2 matching_research_executables 0 free 34288218112
+accounting node=2 elapsed_s=0.035989 user_s=0.021793 sys_s=0.023008 inblock=0 oublock=0 free_bytes=34288218112
+guard exit=0 sampled_peak_KiB=320 swap_start_MiB=369.12 end_MiB=369.12 node=2 peak_sampled_MiB=369.12 thermal_peak=0
+

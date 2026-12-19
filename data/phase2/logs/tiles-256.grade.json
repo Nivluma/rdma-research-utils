@@ -1,0 +1,21 @@
+{
+  "case": "c512_L1a_quiet_trail_at_256",
+  "category": "retrieval",
+  "prompt_sha256": "482f3ec1207a672ea66dc804f8504eda6e6ccaeff67e39a21a870b35f9377a27",
+  "expected": "quiet trail 735",
+  "visible_ids": [
+    98389,
+    19868,
+    223,
+    29264
+  ],
+  "eos": true,
+  "grade": {
+    "passed": true,
+    "reason": "ok",
+    "details": {
+      "decoded_text": "quiet trail 735"
+    }
+  },
+  "log_sha256": "ed15b3cc3770c8f0f317d7e5f2bd6aee0f83d9687c37391d6a84fc1717fa3a68"
+}

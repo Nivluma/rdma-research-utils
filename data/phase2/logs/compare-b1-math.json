@@ -1,0 +1,38 @@
+{
+  "native": "b1-math-native",
+  "packed": "b1-math-mixed",
+  "matched_history_decisions": 2,
+  "top1_rate": 1,
+  "top5_overlap": 0.7,
+  "mean_kl": 1.9960447835149785e-05,
+  "max_kl": 3.949333132853047e-05,
+  "native_self_ppl": 1.0002278177709336,
+  "candidate_on_native_ppl": 1.0002293285275405,
+  "route_sets": 880,
+  "route_set_agreement": 0.7852272727272728,
+  "router_l1": 0.09377426000136363,
+  "served": {
+    "format": "mixed",
+    "calls": "20",
+    "rows": "65",
+    "packed_file_bytes": "346525440",
+    "metal_weight_upload_bytes": "346521600",
+    "submits": "20"
+  },
+  "ids_used": [
+    909,
+    2408,
+    2895,
+    3872,
+    4827,
+    4995,
+    5369,
+    6155,
+    6496,
+    7013,
+    11134,
+    13655,
+    13995
+  ],
+  "logical_file_saving": 29487360
+}
